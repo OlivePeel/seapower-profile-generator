@@ -2,6 +2,8 @@
 
 A Code/DLL mod for *Sea Power: Naval Combat in the Missile Age* (AnchorChain + BepInEx) that captures 1024px transparent PNG side-profile and top-down plan silhouettes with solid helicopter rotor blades.
 
+**Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3841308642
+
 ## Usage
 
 - **In-game browser**: Press `Ctrl+Shift+P` to open the Profile Generator overlay. Search units, filter by mod or category, batch-save every unit in a mod, configure studio lighting/sun controls, toggle tight framing, and optionally copy output directly to the mod folder.
